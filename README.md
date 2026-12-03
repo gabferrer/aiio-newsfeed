@@ -23,17 +23,7 @@ A local, full-stack intelligence platform that autonomously researches, processe
 * **Python 3.8+** (for the FastAPI backend)
 * **Node.js 18+** (for the React frontend)
 * **ChatGPT Desktop App** (Mac/Windows with Workspace write permissions enabled)
-
-### 2. Backend Setup
-The backend handles folder monitoring, data parsing, and database persistence.
-
-1. Navigate to the backend directory.
-2. Install the required Python packages:
-   `pip install fastapi uvicorn sqlalchemy pydantic`
-3. Open `main.py` and update the `SYNC_FOLDER` variable to point to the directory where ChatGPT will save its JSON files.
-4. Start the server:
-   `python main.py`
-   *The server will run on `http://127.0.0.1:8000` and automatically generate `newsroom.db` in the script's directory.*
+* View **Instructions.pdf** for full installation guide
 
 ## Repository Structure
 * `/backend`
