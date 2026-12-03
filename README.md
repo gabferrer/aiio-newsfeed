@@ -35,16 +35,6 @@ The backend handles folder monitoring, data parsing, and database persistence.
    `python main.py`
    *The server will run on `http://127.0.0.1:8000` and automatically generate `newsroom.db` in the script's directory.*
 
-### 3. Frontend Setup
-The frontend provides the visual interface and handles data filtering.
-
-1. Navigate to the frontend directory.
-2. Install the Node dependencies:
-   `npm install`
-3. Start the development server:
-   `npm run dev`
-   *The UI will typically be available at `http://localhost:5173`.*
-
 ## Repository Structure
 * `/backend`
   * `main.py` - FastAPI server, SQLite configuration, and ingestion logic.
